@@ -1,0 +1,16 @@
+<input type="text">
+<script>
+    var field = document.querySelector("input");
+    
+    // Escuta o evento de pressionar uma tecla
+    field.addEventListener("keydown", function(event) {
+        // Pega a tecla pressionada e converte para minúscula para facilitar a verificação
+        var tecla = event.key.toLowerCase();
+        
+        // Verifica se a tecla é 'q', 'w' ou 'x'
+        if (tecla === 'q' || tecla === 'w' || tecla === 'x') {
+            // Interrompe o comportamento padrão da tecla (que seria digitar a letra no campo)
+            event.preventDefault(); 
+        }
+    });
+</script>

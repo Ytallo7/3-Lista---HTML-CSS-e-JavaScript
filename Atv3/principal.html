@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 400x500</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 400px;
+            height: 500px;
+            font-family: serif;
+            margin: 20px auto;
+            border: 1px solid #ccc;
+        }
+
+        .header {
+            width: 400px;
+            height: 50px;
+            background-color: #d3d3d3;
+            padding: 5px;
+        }
+
+        .principal {
+            width: 400px;
+            height: 350px;
+            background-color: #000;
+            color: #fff;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .titulo-principal {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .colunas {
+            display: flex;
+            flex: 1;
+            gap: 10px;
+        }
+
+        .conteudo {
+            width: 300px;
+            background-color: #d3d3d3;
+            color: #000;
+            padding: 10px;
+        }
+
+        
+        .caixa-branca {
+            background-color: #fff;
+            padding: 10px;
+            margin-top: 10px;
+            height: 250px;
+        }
+
+        .conteudo ul {
+            list-style-type: none;
+        }
+
+        .conteudo a {
+            color: #000;
+            text-decoration: none;
+            display: block;
+            margin-top: 2px;
+        }
+
+        
+        .direita {
+            flex: 1;
+            background-color: #d3d3d3;
+            color: #000;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .imagem {
+            background-color: #fff;
+            width: 100%;
+            height: 200px;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .rodape {
+            width: 400px;
+            height: 100px;
+            background-color: #d3d3d3;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        div: Header ( 400x 50)
+    </div>
+
+    <div class="principal">
+        <div class="titulo-principal">div: Principal (400x350)</div>
+        
+        <div class="colunas">
+            <div class="conteudo">
+                div: Conteudo (300x350)
+                <div class="caixa-branca">
+                    <p>Lista Desordenada:</p>
+                    <ul>
+                        <li><a href="#">link: index 1</a></li>
+                        <li><a href="#">link: index 2</a></li>
+                        <li><a href="#">link: index 3</a></li>
+                        <li><a href="#">link: index 4</a></li>
+                        <li><a href="#">link: index 5</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="direita">
+                div: Direita
+                <div class="imagem">
+                    Imagem
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="rodape">
+        div: Rodape (400x100)
+    </div>
+
+</body>
+</html>

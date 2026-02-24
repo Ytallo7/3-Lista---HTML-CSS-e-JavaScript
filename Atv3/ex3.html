@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Rastro do Mouse</title>
+    <style>
+        .rastro { /* classe para o rastro do mouse */
+            position: absolute;
+            height: 6px; width: 6px;
+            border-radius: 3px;
+            background: teal;
+            pointer-events: none;
+        }
+        
+        body {
+            height: 300px;
+            min-height: 100vh;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <script>
+    
+        var quantidadeDePontos = 15;
+        var pontos = [];
+
+        for (var i = 0; i < quantidadeDePontos; i++) {
+            var div = document.createElement("div");
+            div.className = "rastro";
+            document.body.appendChild(div);
+            pontos.push(div);
+        }
+
+        
+        var pontoAtual = 0;
+
+        window.addEventListener("mousemove", function(event) {
+            
+            var ponto = pontos[pontoAtual];
+            
+            
+            ponto.style.left = (event.pageX - 3) + "px";
+            ponto.style.top = (event.pageY - 3) + "px";
+            
+            
+            pontoAtual = (pontoAtual + 1) % pontos.length;
+        });
+    </script>
+
+</body>
+</html>
